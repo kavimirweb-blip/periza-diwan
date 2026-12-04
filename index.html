@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Periza Couture | The Diwan: Couture for Every Celebration</title>
+<meta name="description" content="Periza Couture: modern pre-set drapes and gowns, lehengas and kurta sets, made to your measurements at 100 Feet Road, Chhatarpur, New Delhi.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Periza Couture · The Diwan">
+<meta property="og:description" content="Couture for every celebration. A website concept by Kavimir.">
+<meta property="og:image" content="https://kavimirweb-blip.github.io/periza-diwan/og.jpg">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#143543">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Raleway:wght@300;400;500;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/store.css?v=1">
+<link rel="stylesheet" href="assets/diwan.css?v=2">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="cusp" clipPathUnits="objectBoundingBox"><path d="M0 1 L0 0.34 C0 0.15 0.22 0 0.5 0 C0.78 0 1 0.15 1 0.34 L1 1 Z"/></clipPath></defs></svg>
+
+<header class="nav" id="nav">
+ <div class="n-row">
+  <div class="n-l">
+   <button class="icon" aria-label="Open menu" id="burger"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+   <nav aria-label="Primary"><button type="button" data-mega="modern">Modern Design</button><button type="button" data-mega="ethnic">Ethnic Dresses</button><button type="button" data-mega="occ">Occasions</button><button type="button" data-mega="atelier">Atelier</button></nav>
+  </div>
+  <a class="n-word" href="#/" aria-label="Periza Couture home"><b>PERIZA COUTURE</b><small>100 FEET ROAD &middot; CHHATARPUR</small></a>
+  <div class="n-r">
+   <button class="icon" aria-label="Search" id="openSearch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+   <button class="icon n-ac" aria-label="Account" id="acctBtn"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20c.6-3.6 3.5-5.5 7-5.5s6.4 1.9 7 5.5"/></svg></button>
+   <button class="icon n-wl" aria-label="Wishlist" id="wishBtn"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="count" id="wishCount" hidden>0</span></button>
+   <a class="n-book" href="#/appointment">Book fitting</a>
+   <button class="n-bag" aria-label="Shopping bag" id="openBag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Bag</span><span class="count" id="bagCount" hidden>0</span></button>
+  </div>
+ </div>
+ <div class="mega" id="mega"></div>
+</header>
+<div class="megadim" id="megadim"></div>
+<div class="drill" id="drill"><div class="dtop"><b>PERIZA COUTURE</b><button id="dclose" aria-label="Close menu">&times;</button></div><div class="dbody"></div></div>
+
+<main id="app"></main>
+
+<footer class="d-foot">
+ <div class="f-top">
+  <div><b class="f-name">PERIZA COUTURE</b><p>100 Feet Road, Chhatarpur, New Delhi &middot; <a href="tel:+919311245297">+91 93112 45297</a> &middot; <a href="https://www.instagram.com/perizacouture/" target="_blank" rel="noopener">@perizacouture</a></p>
+   <form class="news" id="news"><input type="email" placeholder="Your email" aria-label="Email" required><button>Join</button></form></div>
+  <nav><a href="#/modern">Modern Design</a><a href="#/ethnic">Ethnic Dresses</a><a href="#/shop">All pieces</a><a href="#/atelier">Atelier</a><a href="#/track">Track order</a><a href="#/account">My account</a><a href="#/page/shipping">Shipping</a><a href="#/page/returns">Returns</a><a href="app/" target="_blank" rel="noopener">The app</a></nav>
+ </div>
+ <div class="f-giant" aria-hidden="true">PERIZA</div>
+ <p class="f-legal">Concept website by Kavimir, not the official site. Photographs and films from @perizacouture. Piece names, prices, timings and policies are samples to confirm.</p>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="bag" aria-label="Shopping bag" aria-hidden="true">
+ <div class="dh"><h3>Your bag</h3><button class="x" data-close aria-label="Close">×</button></div>
+ <div class="items" id="bagItems"></div>
+ <div class="df" id="bagFoot"></div>
+</aside>
+<div class="search" id="search" aria-hidden="true"><div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center"><span class="caps gold">Search the collection</span><button class="x" id="closeSearch" aria-label="Close search">×</button></div>
+ <input id="q" placeholder="Suit, lehenga, drape…" aria-label="Search"><div class="sres" id="sres"></div></div></div>
+<div class="mdl" id="mdl" role="dialog" aria-modal="true"></div>
+<div class="reelbox" id="reelbox" role="dialog" aria-modal="true" aria-label="Film viewer"></div>
+<div class="toast" id="toast" role="status"></div>
+<button class="filmbtn" id="filmbtn" aria-pressed="false">Pause films</button>
+<a class="fab" href="https://wa.me/919311245297?text=Hi%20Periza%20Couture%2C%20I%20saw%20your%20website%20and%20would%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="WhatsApp Periza Couture"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+<nav class="mbar" aria-label="Quick actions"><a href="tel:+919311245297">Call</a><a href="#" id="mbBag">Bag</a><a href="#/appointment">Book</a></nav>
+<script src="assets/data.js?v=1"></script>
+<script src="assets/diwan.js?v=1"></script>
+<script src="assets/store.js?v=2"></script>
+</body></html>

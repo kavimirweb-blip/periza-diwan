@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Periza Couture App</title>
+<meta name="description" content="The Periza Couture app: shop suits, lehengas, drapes and gowns, watch shoppable looks, book an appointment and track your order.">
+<meta name="theme-color" content="#0d0b0a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Periza">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<div class="stage">
+ <section class="promo">
+  <img src="icons/mono-lg.png" alt="">
+  <h1>Periza Couture, <em>in your pocket</em></h1>
+  <p>The app for suits, lehengas, drapes and gowns. Open it on your phone, or tap the frame to try it here.</p>
+  <ul><li>Stories and a shoppable video feed</li><li>Shop by occasion, size and silhouette</li><li>Book a private styling in two taps</li><li>Track every order, stage by stage</li><li>Saved measurements for made-to-measure</li></ul>
+ </section>
+ <div class="device"><div class="screen" id="screen">
+  <div class="sbar" id="sbar"><span>9:41</span><span>5G&nbsp;&nbsp;▮▮▮</span></div>
+  <main class="view" id="view"></main>
+  <nav class="tabbar" id="tabbar" aria-label="Main"></nav>
+  <div class="scrim" id="scrim"></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="sv" id="sv"></div>
+  <div class="onb" id="onb" hidden></div>
+  <div class="splash" id="splash"><div><img src="icons/mono-lg.png" alt=""><h1>PERIZA <em>COUTURE</em></h1><p>CHHATARPUR</p></div></div>
+ </div></div>
+ <aside class="side2">
+  <p class="caps" style="color:#dcc59a;margin-bottom:12px">Same business, three surfaces</p>
+  <p><a href="../index.html" target="_blank" rel="noopener">The website</a> and this app share one catalogue, cart and order list. Orders placed here show up live in the <a href="../admin/" target="_blank" rel="noopener">admin panel</a>.</p>
+  <p style="margin-top:16px">On a phone, open this page and choose “Add to Home Screen” to install it. <button id="installBtn" class="caps" style="color:#dcc59a;text-decoration:underline;display:none;margin-top:10px">Install app</button></p>
+  <p style="margin-top:16px;font-size:12px;opacity:.7">Design demo. Prices and sample orders are demo values.</p>
+ </aside>
+</div>
+<script src="../assets/data.js?v=4"></script>
+<script src="app.js?v=1"></script>
+</body></html>

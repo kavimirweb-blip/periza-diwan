@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Periza Couture Admin | Orders, products and customers</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/mono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css?v=2">
+</head>
+<body>
+<div id="login" class="login">
+ <form class="lbox" id="lform">
+  <img src="../img/mono.png" alt="" width="64" height="64" style="border-radius:50%">
+  <h1>Periza <em>Admin</em></h1>
+  <p>Sign in to manage orders, products and customers.</p>
+  <label>Email<input id="lem" type="email" value="admin@perizacouture.demo" autocomplete="username"></label>
+  <label>Password<input id="lpw" type="password" value="demo123" autocomplete="current-password"></label>
+  <button class="btn pri" type="submit">Sign in</button>
+  <p class="hint">Demo login is filled in for you. This is a design demo: data lives in this browser only.</p>
+ </form>
+</div>
+
+<div id="shell" class="shell" hidden>
+ <aside class="side" id="side">
+  <a class="logo" href="#/"><img src="../img/mono.png" alt="" width="34" height="34"><span>Periza<small>Admin</small></span></a>
+  <nav id="nav"></nav>
+  <div class="sidefoot"><a href="../index.html" target="_blank" rel="noopener">View storefront ↗</a><a href="../app/" target="_blank" rel="noopener">Open the app ↗</a><button id="logout">Sign out</button></div>
+ </aside>
+ <div class="main">
+  <header class="top">
+   <button class="menuBtn" id="menuBtn" aria-label="Menu">☰</button>
+   <div class="search"><span>⌕</span><input id="gsearch" placeholder="Search orders, customers, products…" aria-label="Search"></div>
+   <div class="topr"><span class="demo">Demo data</span><button class="bell" id="bell" aria-label="Notifications">🔔<i id="belln" hidden>0</i></button><div class="me"><b>AD</b><span>Admin<small>Owner</small></span></div></div>
+  </header>
+  <main id="view" class="view"></main>
+ </div>
+</div>
+<div class="over" id="over"></div>
+<aside class="panel" id="panel" aria-hidden="true"></aside>
+<div class="modal" id="modal"></div>
+<div class="toasts" id="toasts"></div>
+<script src="../assets/data.js?v=2"></script>
+<script src="admin.js?v=2"></script>
+</body></html>
